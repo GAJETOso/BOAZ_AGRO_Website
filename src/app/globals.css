@@ -717,6 +717,26 @@ section { padding: 100px 5vw; }
 }
 
 /* ── CONTACT ────────────────────────────────────── */
+#faq { background:var(--white); }
+.faq-inner { max-width:900px; margin:0 auto; }
+.faq-list { display:flex; flex-direction:column; gap:14px; margin-top:40px; }
+.faq-item {
+    background:var(--cream);
+    border:1px solid rgba(46,107,62,0.12);
+    padding:0 24px;
+    transition:border-color 0.3s var(--ease-premium);
+}
+.faq-item[open], .faq-item:hover { border-color:var(--gold); }
+.faq-item summary {
+    cursor:pointer; list-style:none; padding:20px 0;
+    font-weight:600; font-size:1.05rem; color:var(--forest);
+    display:flex; justify-content:space-between; gap:16px;
+}
+.faq-item summary::-webkit-details-marker { display:none; }
+.faq-item summary::after { content:"+"; color:var(--sage); font-size:1.3rem; line-height:1; }
+.faq-item[open] summary::after { content:"−"; }
+.faq-item p { padding:0 0 20px; color:var(--muted); line-height:1.7; }
+
 #contact {
     background: linear-gradient(160deg, var(--leaf) 0%, var(--forest) 100%);
     position:relative; overflow:hidden;
