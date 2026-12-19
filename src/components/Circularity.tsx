@@ -1,4 +1,5 @@
 import Reveal from "./Reveal";
+import ChainExplode from "./ChainExplode";
 import { circularEconomyFeatures, circularEconomyRows } from "../data/circularEconomy";
 
 export default function Circularity() {
@@ -40,21 +41,7 @@ export default function Circularity() {
         </Reveal>
 
         <Reveal className="circularity-visual">
-          <div className="chain-visual">
-            {circularEconomyRows.map((row, i) => (
-              <div className="chain-row" key={i}>
-                {row.map((cell) => (
-                  <div
-                    className={`chain-cell${cell.highlight ? " highlight" : ""}`}
-                    key={cell.label}
-                  >
-                    <span>{cell.icon}</span>
-                    <p>{cell.label}</p>
-                  </div>
-                ))}
-              </div>
-            ))}
-          </div>
+          <ChainExplode rows={circularEconomyRows} />
         </Reveal>
       </div>
     </section>

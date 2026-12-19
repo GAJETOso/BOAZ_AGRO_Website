@@ -641,6 +641,18 @@ section { padding: 100px 5vw; }
 }
 .chain-cell.highlight p { color:var(--amber); }
 
+/* Exploded-view mode (ChainExplode): transform is driven per scroll frame,
+   so only colours keep their hover transition, and the hub sits on top. */
+.chain-visual.exploding .chain-cell {
+    transition: background 0.35s var(--ease-premium), border-color 0.35s var(--ease-premium);
+    will-change: transform, opacity;
+    position: relative;
+}
+.chain-visual.exploding .chain-cell[data-row="1"][data-col="1"] {
+    z-index: 2;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+}
+
 /* ── CIRCULAR ECONOMY ───────────────────────────── */
 #circularity {
     background: linear-gradient(135deg, var(--forest) 0%, var(--leaf) 100%);
@@ -1028,6 +1040,7 @@ footer {
     .about-visual { display:none; }
     .agritech-inner { grid-template-columns:1fr; }
     .logistics-inner { grid-template-columns:1fr; }
+    .circularity-inner { grid-template-columns:1fr; gap:48px; }
     .why-top { grid-template-columns:1fr; }
     .contact-inner { grid-template-columns:1fr; }
     .footer-top { grid-template-columns:1fr 1fr; }
