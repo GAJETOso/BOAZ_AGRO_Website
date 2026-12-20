@@ -1043,3 +1043,15 @@ footer {
     .footer-top { grid-template-columns:1fr; }
     .divisions-grid { grid-template-columns:1fr; }
 }
+
+/* Policy pages */
+.prose table { width: 100%; border-collapse: collapse; margin: 0 0 20px; font-size: 14px; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid rgba(10, 34, 18, 0.12); line-height: 1.6; color: var(--charcoal); }
+.prose th { font-weight: 600; color: var(--forest); background: rgba(200, 135, 42, 0.08); }
+.prose .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.prose ol { margin: 0 0 16px 20px; }
+.prose ol li { font-size: 15px; line-height: 1.8; color: var(--charcoal); margin-bottom: 8px; }
+.policy-links { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(10, 34, 18, 0.12); }
+.prose a { color: var(--forest); font-weight: 500; text-decoration-color: var(--amber); text-underline-offset: 3px; }
+.prose a:hover { color: var(--amber); }
+.prose code { font-size: 13px; background: rgba(10, 34, 18, 0.06); padding: 1px 5px; border-radius: 4px; }

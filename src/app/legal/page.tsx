@@ -46,7 +46,14 @@ export default function LegalPage() {
             <li><a href="/safeguarding">Safeguarding Policy</a></li>
             <li><a href="/whistleblower">Whistleblower Policy</a></li>
             <li><a href="/aml-policy">Anti-Money Laundering (AML) Policy</a></li>
-            <li><a href="/refund-policy">Refund Policy</a></li>
+          </ul>
+          <p>Policies for customers, platform members and website visitors:</p>
+          <ul>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+            <li><a href="/eula">End User Licence Agreement</a> (BoazConnect)</li>
+            <li><a href="/cookie-policy">Cookie Policy</a></li>
+            <li><a href="/refund-policy">Refund &amp; Disclaimer Policy</a></li>
           </ul>
 
           <h2>Data Protection</h2>
@@ -54,7 +61,8 @@ export default function LegalPage() {
             We process personal data — of employees, smallholder partners, and business contacts —
             in line with the Nigeria Data Protection Act 2023. Data collected through this website
             (e.g. via our enquiry form) is used solely to respond to your enquiry and is not sold or
-            shared with third parties for marketing purposes.
+            shared with third parties for marketing purposes. Our{" "}
+            <a href="/privacy-policy">Privacy Policy</a> explains this in full, including your rights.
           </p>
 
           <h2>Contact</h2>
