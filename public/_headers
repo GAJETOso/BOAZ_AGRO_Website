@@ -1,0 +1,12 @@
+# Cloudflare static-asset headers (Workers assets read this file).
+# Next.js build output has hashed names and never changes.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Photos keep their names when replaced, so cache for a week and refresh in the background.
+/*.avif
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/*.webp
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/*.jpg
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
