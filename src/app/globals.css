@@ -112,6 +112,21 @@ nav.scrolled {
 }
 .nav-links a.nav-staff::after { display: none; }
 
+.nav-links a.nav-client {
+    color: var(--cream);
+    border: 1px solid rgba(247,237,216,0.45);
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.nav-links a.nav-client:hover {
+    background: rgba(247,237,216,0.1);
+    border-color: var(--cream);
+}
+.nav-links a.nav-client::after { display: none; }
+
 .hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; }
 .hamburger span { display:block; width:24px; height:2px; background:var(--cream); transition:all 0.35s var(--ease-premium); }
 
@@ -539,6 +554,7 @@ section { padding: 100px 5vw; }
     transition:all 0.35s var(--ease-premium);
 }
 .feature-item:hover { border-color:rgba(200,135,42,0.3); background:rgba(200,135,42,0.05); }
+.agritech-actions { display:flex; flex-wrap:wrap; gap:16px; }
 .fi-icon { font-size:20px; flex-shrink:0; margin-top:2px; }
 .fi-text h6 { color:var(--cream); font-size:14px; font-weight:600; margin-bottom:3px; }
 .fi-text p { color:rgba(247,237,216,0.68); font-size:12.5px; line-height:1.55; }
@@ -1050,14 +1066,28 @@ footer {
 }
 
 /* ── RESPONSIVE ─────────────────────────────────── */
+/* Keep the full menu on one line on laptops; below 1280px it no longer fits. */
+.nav-links a, .nav-cta { white-space: nowrap; }
+@media (max-width:1750px) {
+    .nav-links { gap:16px; align-items:center; }
+    .nav-links a { font-size:12px; letter-spacing:0.5px; }
+    .nav-links a.nav-staff, .nav-links a.nav-client { font-size:11px; letter-spacing:0.5px; padding:4px 8px; }
+    .nav-cta { padding:10px 16px; font-size:11px; letter-spacing:1px; }
+}
+@media (min-width:1280px) and (max-width:1400px) {
+    nav { padding:0 24px; }
+}
+@media (max-width:1279px) {
+    .nav-links, .nav-cta { display:none; }
+    .hamburger { display:flex; }
+}
+
 @media (max-width:1100px) {
     .divisions-grid { grid-template-columns:repeat(3,1fr); }
     .commodities-grid { grid-template-columns:repeat(2,1fr); }
 }
 
 @media (max-width:900px) {
-    .nav-links, .nav-cta { display:none; }
-    .hamburger { display:flex; }
     .hero-content { grid-template-columns:1fr; }
     .hero-right { display:none; }
     .about-grid { grid-template-columns:1fr; }

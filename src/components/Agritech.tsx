@@ -1,5 +1,6 @@
 import Reveal from "./Reveal";
 import { agritechFeatures } from "../data/agritech";
+import { PLATFORM_URL } from "../data/legal";
 
 export default function Agritech() {
   return (
@@ -10,7 +11,7 @@ export default function Agritech() {
             <div className="mockup-dot"></div>
             <div className="mockup-dot"></div>
             <div className="mockup-dot"></div>
-            <div className="mockup-url">boazagro.com/platform</div>
+            <div className="mockup-url">platform.boazagro.com</div>
           </div>
           <div className="mockup-body"></div>
         </Reveal>
@@ -37,9 +38,19 @@ export default function Agritech() {
               </div>
             ))}
           </div>
-          <a href="#contact" className="btn-primary">
-            Request a Demo
-          </a>
+          <div className="agritech-actions">
+            <a href="#contact" className="btn-primary">
+              Request a Demo
+            </a>
+            <a
+              href={PLATFORM_URL}
+              className="btn-outline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              BoazConnect Login
+            </a>
+          </div>
         </Reveal>
       </div>
     </section>

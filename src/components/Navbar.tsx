@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import LogoMark from "./LogoMark";
+import { PLATFORM_URL } from "../data/legal";
 
 const NAV_LINKS = [
   { label: "About", href: "#about" },
@@ -59,6 +60,17 @@ export default function Navbar() {
             </a>
           </li>
         ))}
+        <li>
+          <a
+            href={PLATFORM_URL}
+            className="nav-client"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setMenuOpen(false)}
+          >
+            BoazConnect Login
+          </a>
+        </li>
         <li>
           <a
             href="https://portal.boazagro.com/"

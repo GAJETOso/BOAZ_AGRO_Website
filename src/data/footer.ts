@@ -1,4 +1,5 @@
 import type { FooterColumn } from "../types";
+import { PLATFORM_URL } from "./legal";
 
 export const footerColumns: FooterColumn[] = [
   {
@@ -43,6 +44,7 @@ export const footerColumns: FooterColumn[] = [
   {
     title: "Resources",
     links: [
+      { label: "BoazConnect Login", href: PLATFORM_URL, external: true },
       { label: "Annual Reports", href: "/resources/reports" },
       { label: "Financial Statements", href: "/resources/financials" },
       { label: "Invest With Us", href: "#why" },
