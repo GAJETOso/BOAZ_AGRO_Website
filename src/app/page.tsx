@@ -1,3 +1,4 @@
+import { preload } from "react-dom";
 import Navbar from "../components/Navbar";
 import ScrollProgress from "../components/ScrollProgress";
 import Hero from "../components/Hero";
@@ -14,6 +15,9 @@ import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 
 export default function Home() {
+  // The hero photo is the largest thing on the first screen: start it early.
+  // Browsers without AVIF ignore this hint and use the CSS fallback.
+  preload("/hero_bg.avif", { as: "image", type: "image/avif", fetchPriority: "high" });
   return (
     <>
       <ScrollProgress />
