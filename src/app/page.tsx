@@ -9,6 +9,7 @@ import Exports from "../components/Exports";
 import Logistics from "../components/Logistics";
 import Circularity from "../components/Circularity";
 import Why from "../components/Why";
+import Faq from "../components/Faq";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 
@@ -26,6 +27,7 @@ export default function Home() {
       <Logistics />
       <Circularity />
       <Why />
+      <Faq />
       <Contact />
       <Footer />
     </>
