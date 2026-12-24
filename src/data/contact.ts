@@ -1,7 +1,7 @@
 import type { ContactCard } from "../types";
 
 export const contactCards: ContactCard[] = [
-  { icon: "📍", label: "Headquarters", value: "Boaz Agro House, Central Business District, Abuja, FCT, Nigeria" },
+  { icon: "📍", label: "Headquarters", value: "Abuja, FCT, Nigeria" },
   { icon: "📞", label: "Phone", value: "+234 (0) 800 BOAZ AGRO" },
   { icon: "✉️", label: "Email", value: "partnerships@boazagro.com" },
   { icon: "🌐", label: "Website", value: "www.boazagro.com" },
