@@ -23,10 +23,10 @@ export default function Footer() {
               enterprise for the 21st century.
             </p>
             <div className="footer-socials">
-              <a href="#" className="social-btn">𝕏</a>
-              <a href="#" className="social-btn">in</a>
-              <a href="#" className="social-btn">f</a>
-              <a href="#" className="social-btn">▶</a>
+              <a href="#" className="social-btn" aria-label="Follow us on X">𝕏</a>
+              <a href="#" className="social-btn" aria-label="Follow us on LinkedIn">in</a>
+              <a href="#" className="social-btn" aria-label="Follow us on Facebook">f</a>
+              <a href="#" className="social-btn" aria-label="Follow us on YouTube">▶</a>
             </div>
           </div>
 
