@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { label: "Exports", href: "#exports" },
   { label: "Logistics", href: "#logistics" },
   { label: "Sustainability", href: "#circularity" },
+  { label: "FAQ", href: "#faq" },
   { label: "Contact", href: "#contact" },
 ];
 

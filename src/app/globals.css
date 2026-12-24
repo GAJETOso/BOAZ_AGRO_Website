@@ -645,6 +645,18 @@ section { padding: 100px 5vw; }
 }
 .chain-cell.highlight p { color:var(--amber); }
 
+/* Exploded-view mode (ChainExplode): transform is driven per scroll frame,
+   so only colours keep their hover transition, and the hub sits on top. */
+.chain-visual.exploding .chain-cell {
+    transition: background 0.35s var(--ease-premium), border-color 0.35s var(--ease-premium);
+    will-change: transform, opacity;
+    position: relative;
+}
+.chain-visual.exploding .chain-cell[data-row="1"][data-col="1"] {
+    z-index: 2;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+}
+
 /* ── CIRCULAR ECONOMY ───────────────────────────── */
 #circularity {
     background: linear-gradient(135deg, var(--forest) 0%, var(--leaf) 100%);
@@ -721,6 +733,26 @@ section { padding: 100px 5vw; }
 }
 
 /* ── CONTACT ────────────────────────────────────── */
+#faq { background:var(--white); }
+.faq-inner { max-width:900px; margin:0 auto; }
+.faq-list { display:flex; flex-direction:column; gap:14px; margin-top:40px; }
+.faq-item {
+    background:var(--cream);
+    border:1px solid rgba(46,107,62,0.12);
+    padding:0 24px;
+    transition:border-color 0.3s var(--ease-premium);
+}
+.faq-item[open], .faq-item:hover { border-color:var(--gold); }
+.faq-item summary {
+    cursor:pointer; list-style:none; padding:20px 0;
+    font-weight:600; font-size:1.05rem; color:var(--forest);
+    display:flex; justify-content:space-between; gap:16px;
+}
+.faq-item summary::-webkit-details-marker { display:none; }
+.faq-item summary::after { content:"+"; color:var(--sage); font-size:1.3rem; line-height:1; }
+.faq-item[open] summary::after { content:"−"; }
+.faq-item p { padding:0 0 20px; color:var(--muted); line-height:1.7; }
+
 #contact {
     background: linear-gradient(160deg, var(--leaf) 0%, var(--forest) 100%);
     position:relative; overflow:hidden;
@@ -1032,6 +1064,7 @@ footer {
     .about-visual { display:none; }
     .agritech-inner { grid-template-columns:1fr; }
     .logistics-inner { grid-template-columns:1fr; }
+    .circularity-inner { grid-template-columns:1fr; gap:48px; }
     .why-top { grid-template-columns:1fr; }
     .contact-inner { grid-template-columns:1fr; }
     .footer-top { grid-template-columns:1fr 1fr; }
@@ -1047,3 +1080,15 @@ footer {
     .footer-top { grid-template-columns:1fr; }
     .divisions-grid { grid-template-columns:1fr; }
 }
+
+/* Policy pages */
+.prose table { width: 100%; border-collapse: collapse; margin: 0 0 20px; font-size: 14px; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid rgba(10, 34, 18, 0.12); line-height: 1.6; color: var(--charcoal); }
+.prose th { font-weight: 600; color: var(--forest); background: rgba(200, 135, 42, 0.08); }
+.prose .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.prose ol { margin: 0 0 16px 20px; }
+.prose ol li { font-size: 15px; line-height: 1.8; color: var(--charcoal); margin-bottom: 8px; }
+.policy-links { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(10, 34, 18, 0.12); }
+.prose a { color: var(--forest); font-weight: 500; text-decoration-color: var(--amber); text-underline-offset: 3px; }
+.prose a:hover { color: var(--amber); }
+.prose code { font-size: 13px; background: rgba(10, 34, 18, 0.06); padding: 1px 5px; border-radius: 4px; }
