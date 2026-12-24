@@ -1,12 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <polygon points="50,2 96,25 96,75 50,98 4,75 4,25" fill="#C8872A" />
-  <text
-    x="50"
-    y="68"
-    text-anchor="middle"
-    font-family="Georgia, 'Times New Roman', serif"
-    font-size="56"
-    font-weight="700"
-    fill="#0A2212"
-  >B</text>
+  <polygon points="50,2 96,25 96,75 50,98 4,75 4,25" fill="#5FA843" />
+  <path d="M28 70C21 42 44 22 79 22C81 56 60 80 28 70Z" fill="#0A2212" />
+  <path d="M24 76C36 63 46 52 66 36M38 61L37 46M49 50L63 53" fill="none" stroke="#5FA843" stroke-width="4" stroke-linecap="round" />
+  <path d="M24 76L30 69" fill="none" stroke="#0A2212" stroke-width="5" stroke-linecap="round" />
 </svg>

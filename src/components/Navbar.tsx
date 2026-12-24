@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import LogoMark from "./LogoMark";
 
 const NAV_LINKS = [
   { label: "About", href: "#about" },
@@ -25,7 +26,7 @@ export default function Navbar() {
   return (
     <nav id="navbar" className={scrolled ? "scrolled" : ""}>
       <a href="#hero" className="nav-logo">
-        <div className="logo-mark">B</div>
+        <LogoMark />
         <div className="logo-text">
           <strong>BOAZ AGRO</strong>
           <span>Limited</span>
