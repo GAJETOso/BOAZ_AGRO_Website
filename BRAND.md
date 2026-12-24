@@ -10,6 +10,8 @@ related: "[[Architecture]], [[README]]"
 
 # Brand & Visual Identity
 
+> **Scope:** apart from Identity and Logo, this page describes the **internal portal**, which lives in another codebase. Files such as `src/styles/theme.js` and `src/lib/company.js` are not in the website repository, and the website uses different colours and fonts (see `src/app/globals.css` and `src/app/fonts.ts`).
+
 There was no written style guide for this project before this document — colour and type choices live only as inline styles scattered across ~100 files. This page writes down what the portal actually uses today, grounded in the real code (`src/styles/theme.js`, `src/lib/company.js`, and real usage counts), not a new design proposal. Where the current code is inconsistent with itself, that's called out rather than smoothed over.
 
 ## Identity
@@ -21,7 +23,17 @@ Source of truth: `src/lib/company.js`.
 | Legal name | BOAZ AGRO LIMITED |
 | Trading name | Boaz Agro Holdings |
 | CAC registration | RC 9390351 |
-| Logo | 🌿 (an emoji glyph — there is no actual logo image/SVG file in the project; `public/favicon.svg` is a separate, simpler leaf mark used only as the browser tab icon) |
+| Logo | A leaf in a leaf-green (`#5FA843`) hexagon, drawn once in `src/app/icon.svg` in the website repository. See [Logo](#logo) below. |
+
+## Logo
+
+The logo is a dark-green (`#0A2212`) leaf inside a leaf-green (`#5FA843`) hexagon.
+
+- **Source drawing:** `src/app/icon.svg`. The website's header, footer and browser tab use this file.
+- **Icons:** `npm run icons` rebuilds `favicon.ico` and `apple-icon.png` (phone home screen) from it.
+- **In code:** the website lists its path in `src/data/images.ts`.
+
+The internal portal was last described here as using a 🌿 emoji in place of a logo. Replace it with this drawing when the portal is next updated.
 
 ## Colour
 
