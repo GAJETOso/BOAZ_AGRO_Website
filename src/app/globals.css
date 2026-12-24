@@ -55,15 +55,7 @@ nav.scrolled {
 .nav-logo {
     display: flex; align-items: center; gap: 12px; text-decoration: none;
 }
-.logo-mark {
-    width: 44px; height: 44px;
-    background: var(--lime);  /* leaf-green logo hexagon */
-    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
-    display: flex; align-items: center; justify-content: center;
-    font-family: var(--font-bebas), sans-serif;
-    font-size: 18px; color: var(--forest);
-    flex-shrink: 0;
-}
+.logo-mark { width: 44px; height: 44px; flex-shrink: 0; }
 .logo-text { display:flex; flex-direction:column; line-height:1.1; }
 .logo-text strong {
     font-family: var(--font-cormorant), serif;
@@ -133,8 +125,10 @@ nav.scrolled {
 
 .hero-bg {
     position: absolute; top:-12%; left:0; right:0; height:124%;
-    background: linear-gradient(rgba(10, 34, 18, 0.7), rgba(10, 34, 18, 0.9)), url('/hero_bg.jpg') center/cover no-repeat;
-    background-image: linear-gradient(rgba(10, 34, 18, 0.7), rgba(10, 34, 18, 0.9)), image-set(url('/hero_bg.avif') type('image/avif'), url('/hero_bg.webp') type('image/webp'), url('/hero_bg.jpg') type('image/jpeg'));
+    background: linear-gradient(rgba(10, 34, 18, 0.7), rgba(10, 34, 18, 0.9)), var(--img-hero-jpg) center/cover no-repeat;
+}
+@supports (background-image: image-set(url('a.avif') type('image/avif'))) {
+    .hero-bg { background-image: linear-gradient(rgba(10, 34, 18, 0.7), rgba(10, 34, 18, 0.9)), var(--img-hero); }
 }
 
 /* Animated grid lines */
@@ -358,10 +352,12 @@ section { padding: 100px 5vw; }
 }
 .about-img-frame {
     width:100%; aspect-ratio:4/5;
-    background: url('/about_image.jpg') center/cover no-repeat;
-    background-image: image-set(url('/about_image.avif') type('image/avif'), url('/about_image.webp') type('image/webp'), url('/about_image.jpg') type('image/jpeg'));
+    background: var(--img-about-jpg) center/cover no-repeat;
     position:relative; overflow:hidden;
     border: 1px solid rgba(200,135,42,0.2);
+}
+@supports (background-image: image-set(url('a.avif') type('image/avif'))) {
+    .about-img-frame { background-image: var(--img-about); }
 }
 
 .about-badge {
@@ -523,8 +519,10 @@ section { padding: 100px 5vw; }
 .mockup-body { 
     padding:0;
     height: 400px;
-    background: url('/agritech_preview.jpg') center/cover no-repeat;
-    background-image: image-set(url('/agritech_preview.avif') type('image/avif'), url('/agritech_preview.webp') type('image/webp'), url('/agritech_preview.jpg') type('image/jpeg'));
+    background: var(--img-agritech-jpg) center/cover no-repeat;
+}
+@supports (background-image: image-set(url('a.avif') type('image/avif'))) {
+    .mockup-body { background-image: var(--img-agritech); }
 }
 
 .agritech-content .section-title { color:var(--cream); margin-bottom:20px; }

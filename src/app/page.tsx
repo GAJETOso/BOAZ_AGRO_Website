@@ -13,11 +13,12 @@ import Why from "../components/Why";
 import Faq from "../components/Faq";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
+import { photos } from "../data/images";
 
 export default function Home() {
   // The hero photo is the largest thing on the first screen: start it early.
   // Browsers without AVIF ignore this hint and use the CSS fallback.
-  preload("/hero_bg.avif", { as: "image", type: "image/avif", fetchPriority: "high" });
+  preload(photos.hero.avif, { as: "image", type: "image/avif", fetchPriority: "high" });
   return (
     <>
       <ScrollProgress />
