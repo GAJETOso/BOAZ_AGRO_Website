@@ -10,5 +10,8 @@
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
-  }
+  },
+  // Cloudflare's per-branch builds run `wrangler preview`, which needs this block.
+  // Empty is fine: previews reuse the settings above.
+  "previews": {}
 }

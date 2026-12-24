@@ -1,4 +1,5 @@
 import { footerColumns, certBadges } from "../data/footer";
+import LogoMark from "./LogoMark";
 
 export default function Footer() {
   return (
@@ -11,7 +12,7 @@ export default function Footer() {
               className="nav-logo footer-brand"
               style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: 12 }}
             >
-              <div className="logo-mark">B</div>
+              <LogoMark />
               <div className="logo-text">
                 <strong style={{ fontSize: 18, color: "var(--cream)" }}>BOAZ AGRO</strong>
                 <span style={{ color: "var(--amber)" }}>LIMITED</span>
