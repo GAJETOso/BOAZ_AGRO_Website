@@ -48,7 +48,7 @@ export default function Agritech() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              BoazConnect Login
+              BoazConnect
             </a>
           </div>
         </Reveal>

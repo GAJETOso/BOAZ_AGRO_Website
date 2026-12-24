@@ -44,7 +44,7 @@ export const footerColumns: FooterColumn[] = [
   {
     title: "Resources",
     links: [
-      { label: "BoazConnect Login", href: PLATFORM_URL, external: true },
+      { label: "BoazConnect", href: PLATFORM_URL, external: true },
       { label: "Annual Reports", href: "/resources/reports" },
       { label: "Financial Statements", href: "/resources/financials" },
       { label: "Invest With Us", href: "#why" },
@@ -65,7 +65,7 @@ export const footerColumns: FooterColumn[] = [
       { label: "End User Licence Agreement", href: "/eula" },
       { label: "Cookie Policy", href: "/cookie-policy" },
       { label: "Refund & Disclaimer Policy", href: "/refund-policy" },
-      { label: "🔒 Staff Portal", href: "https://portal.boazagro.com/", external: true },
+      { label: "🔒 Staff Portal", href: "https://internal.boazagro.com/", external: true },
     ],
   },
 ];
