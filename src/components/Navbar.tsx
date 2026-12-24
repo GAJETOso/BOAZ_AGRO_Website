@@ -68,12 +68,12 @@ export default function Navbar() {
             rel="noopener noreferrer"
             onClick={() => setMenuOpen(false)}
           >
-            BoazConnect Login
+            BoazConnect
           </a>
         </li>
         <li>
           <a
-            href="https://portal.boazagro.com/"
+            href="https://internal.boazagro.com/"
             className="nav-staff"
             target="_blank"
             rel="noopener noreferrer"
