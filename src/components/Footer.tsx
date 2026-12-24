@@ -1,4 +1,5 @@
 import { footerColumns, certBadges } from "../data/footer";
+import LogoMark from "./LogoMark";
 
 export default function Footer() {
   return (
@@ -11,7 +12,7 @@ export default function Footer() {
               className="nav-logo footer-brand"
               style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: 12 }}
             >
-              <div className="logo-mark">B</div>
+              <LogoMark />
               <div className="logo-text">
                 <strong style={{ fontSize: 18, color: "var(--cream)" }}>BOAZ AGRO</strong>
                 <span style={{ color: "var(--amber)" }}>LIMITED</span>
@@ -55,7 +56,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>© 2026 BOAZ AGRO LIMITED. All rights reserved. RC No. 0000000 — CAC Nigeria.</p>
+          <p>© 2026 BOAZ AGRO LIMITED. All rights reserved. RC No. 9390351 — CAC Nigeria.</p>
           <div className="footer-cert">
             {certBadges.map((badge) => (
               <span className="cert-badge" key={badge}>
