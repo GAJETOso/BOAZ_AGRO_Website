@@ -5,13 +5,14 @@ import { COMPANY, CONTACT_EMAIL, PLATFORM_URL, RC_NUMBER } from "../../data/lega
 export const metadata: Metadata = {
   title: "Terms of Service — BOAZ AGRO LIMITED",
   description:
-    "The terms that govern use of boazagro.com and BoazConnect, BOAZ AGRO's farm-to-market platform for farmers, buyers and logistics partners.",
+    "The terms that govern use of boazagro.com and BoazConnect, BOAZ AGRO's farm-to-market platform for farmers, buyers and suppliers.",
 };
 
 export default function TermsPage() {
   return (
     <PolicyPage
       current="/terms"
+      effective="26 December 2026"
       title={<>Terms of <em>Service</em></>}
       desc="The rules for using boazagro.com and BoazConnect, our farm-to-market platform. Please read them before you use either."
     >
@@ -30,18 +31,25 @@ export default function TermsPage() {
 
       <h2>2. BoazConnect accounts</h2>
       <ul>
-        <li>BoazConnect is for farmers, buyers and logistics partners registered with BOAZ AGRO. We create accounts; there is no public sign-up.</li>
-        <li>You must be at least 18 and give us accurate information, and keep it up to date.</li>
+        <li>Anyone aged 18 or over may create a free account as a farmer, buyer or supplier, after accepting these terms and our other agreements. We may also set up accounts ourselves, including for logistics partners and staff.</li>
+        <li>We review new accounts before they can be used in full, and may ask for details or documents to check who you are. We may refuse or withdraw approval.</li>
+        <li>Once approved, you may hold more than one role and switch between them. What you can do depends on the role you are using.</li>
+        <li>You must give us accurate information and keep it up to date.</li>
         <li>Keep your password secret and do not let anyone else use your account. You are responsible for what happens under it. Tell us at once if you think someone else has used it.</li>
         <li>We may suspend or close an account that breaks these terms, puts other members at risk, or has been inactive for a long time. Where we can, we will tell you why first.</li>
       </ul>
+      <h3>Paid membership</h3>
+      <p>An account is free. Where we offer paid membership, the price and the benefits are shown before you pay. You pay once for a month or a year; it does not renew by itself, and paying again adds time to what you have left. Refunds are covered by our <a href="/refund-policy">Refund &amp; Disclaimer Policy</a>.</p>
 
-      <h2>3. The marketplace</h2>
+      <h2>3. Buying and selling</h2>
+      <p><strong>Unless we say otherwise for a particular product or service, BOAZ AGRO is not the seller or the buyer.</strong> The agreement to sell is between the members concerned.</p>
       <ul>
-        <li><strong>BOAZ AGRO is not the seller or the buyer.</strong> The marketplace lets farmers list produce and buyers make offers. When a farmer accepts an offer, the agreement to sell is between that farmer and that buyer.</li>
-        <li><strong>Listings must be honest.</strong> Farmers must own, or be entitled to sell, what they list, and describe its quantity, grade, condition and location accurately.</li>
-        <li><strong>Offers are made in good faith.</strong> Buyers should only make offers they intend to honour. A buyer may withdraw an offer until the farmer accepts it.</li>
-        <li><strong>Payment and delivery</strong> are agreed between farmer and buyer, unless BOAZ AGRO separately agrees in writing to provide a service such as logistics or finance.</li>
+        <li><strong>Listings must be honest.</strong> Sellers must own, or be entitled to sell, what they list, and describe it, its quantity, grade, condition and location accurately.</li>
+        <li><strong>Marketplace.</strong> Farmers list produce and buyers make offers. A buyer may withdraw an offer until the farmer accepts it. Payment and delivery for an accepted offer are agreed between the two of them.</li>
+        <li><strong>Shop and group buys.</strong> Sellers offer goods and services at stated prices. Where online payment is offered, we hold the money until the buyer confirms delivery and then pay the seller, less our commission. A paid order that is cancelled is refunded. Some orders are paid on delivery.</li>
+        <li><strong>Delivery.</strong> At checkout the buyer chooses delivery by BOAZ AGRO, for the fee shown, or arranges it with the seller. A delivery code should be given to the driver only when the goods have arrived.</li>
+        <li><strong>Problems.</strong> Report a problem with an order before the money is released. We hold the payment while we look into it, and decide whether it is paid to the seller or refunded to the buyer. This does not limit your legal rights.</li>
+        <li><strong>Anchor agreements and backing.</strong> An anchor agreement records what a buyer and a farmer have agreed; the buyer pays the farmer directly. Registering interest in backing a farmer is not an investment: no money is taken online and no return is promised.</li>
         <li>We may remove listings or offers that are inaccurate, unlawful or that break these terms.</li>
       </ul>
 
@@ -96,7 +104,7 @@ export default function TermsPage() {
       </p>
       <p>Subject to that:</p>
       <ul>
-        <li>We are not responsible for the conduct of other members, or for trades between farmers and buyers, including quality, quantity, payment or delivery disputes. We may help mediate if asked.</li>
+        <li>We are not responsible for the conduct of other members, or for trades between members, including quality, quantity, payment or delivery disputes, except as section 3 says about money we hold. We may help mediate if asked.</li>
         <li>We are not liable for indirect or consequential loss, or for loss of profit, revenue or business opportunity.</li>
         <li>Our total liability to you for any claim about the Services is limited to the greater of the fees you paid us for the service concerned in the 12 months before the claim, or ₦100,000.</li>
       </ul>

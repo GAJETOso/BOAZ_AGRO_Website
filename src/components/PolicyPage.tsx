@@ -9,17 +9,20 @@ export default function PolicyPage({
   title,
   desc,
   current,
+  effective = POLICY_EFFECTIVE_DATE,
   children,
 }: {
   title: React.ReactNode;
   desc: string;
   current: string;
+  // Set when one policy changes on its own date.
+  effective?: string;
   children: React.ReactNode;
 }) {
   return (
     <>
       <Navbar />
-      <PageHero label="Legal" title={title} desc={desc} meta={[`Effective ${POLICY_EFFECTIVE_DATE}`, "Nigeria Data Protection Act 2023"]} />
+      <PageHero label="Legal" title={title} desc={desc} meta={[`Effective ${effective}`, "Nigeria Data Protection Act 2023"]} />
       <div className="page-content">
         <article className="prose">
           {children}
