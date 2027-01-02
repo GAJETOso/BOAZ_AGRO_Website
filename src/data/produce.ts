@@ -6,7 +6,7 @@ export const ourProduce: ProduceGroup[] = [
   { icon: "🫘", name: "Roots & Legumes", items: ["Cassava", "Soybeans"] },
   { icon: "🌴", name: "Cash Crops", items: ["Oil palm", "Cocoa", "Cashew", "Sesame"] },
   { icon: "🍅", name: "Greenhouse Vegetables", items: ["Tomatoes", "Peppers", "Exotic vegetables"] },
-  { icon: "🐄", name: "Livestock", items: ["Cattle", "Goats", "Sheep", "Pigs"] },
+  { icon: "🐄", name: "Livestock", items: ["Cattle", "Goats", "Sheep", "Pigs", "Scorpions"] },
   { icon: "🐔", name: "Poultry", items: ["Chickens", "Turkeys"] },
   { icon: "🐟", name: "Fish & Seafood", items: ["Catfish", "Tilapia", "Prawns"] },
 ];
