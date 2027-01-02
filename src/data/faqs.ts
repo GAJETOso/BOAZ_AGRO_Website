@@ -7,7 +7,7 @@ export const faqs: Faq[] = [
   },
   {
     q: "Which crops and animals does BOAZ AGRO work with?",
-    a: "We cultivate rice, maize, sorghum, soybeans and cassava on our farmland, and grow tomatoes, peppers and exotic vegetables year-round in our greenhouses. Our fish farming division produces catfish, tilapia and prawns in recirculating aquaculture systems. We also rear poultry, cattle, goats and sheep. On BoazConnect, members can also trade pineapple, moringa, ginger, shea, hibiscus and groundnuts for export.",
+    a: "We cultivate rice, maize, sorghum, soybeans and cassava on our farmland, and grow tomatoes, peppers and exotic vegetables year-round in our greenhouses. Our fish farming division produces catfish, tilapia and prawns in recirculating aquaculture systems. We also rear cattle, goats, sheep, pigs, chickens and turkeys. On BoazConnect, members can also trade pineapple, moringa, ginger, shea, hibiscus and groundnuts for export.",
   },
   {
     q: "Which commodities does BOAZ AGRO export?",
