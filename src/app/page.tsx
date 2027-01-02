@@ -7,6 +7,7 @@ import About from "../components/About";
 import Divisions from "../components/Divisions";
 import Agritech from "../components/Agritech";
 import Exports from "../components/Exports";
+import Produce from "../components/Produce";
 import Logistics from "../components/Logistics";
 import Circularity from "../components/Circularity";
 import Why from "../components/Why";
@@ -29,6 +30,7 @@ export default function Home() {
       <Divisions />
       <Agritech />
       <Exports />
+      <Produce />
       <Logistics />
       <Circularity />
       <Why />
