@@ -7,6 +7,7 @@ export const footerColumns: FooterColumn[] = [
     links: [
       { label: "Crop Farming", href: "#divisions" },
       { label: "Livestock", href: "#divisions" },
+      { label: "Crops & Animals", href: "/#produce" },
       { label: "Agro-Processing", href: "#divisions" },
       { label: "Fertilizer", href: "#divisions" },
       { label: "AgriTech", href: "#agritech" },

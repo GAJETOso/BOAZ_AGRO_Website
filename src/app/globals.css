@@ -602,6 +602,14 @@ section { padding: 100px 5vw; }
     display:block;
 }
 
+/* ── CROPS & ANIMALS ────────────────────────────── */
+#produce { background: var(--cream); }
+.produce-top { margin-bottom: 50px; }
+.produce-top .section-label span { color: var(--sage); }
+.produce-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.produce-list li { font-size: 13px; color: var(--forest); background: var(--sand); padding: 5px 12px; border-radius: 999px; }
+.produce-link { display: inline-block; margin-top: 16px; font-size: 13px; font-weight: 600; color: var(--forest); text-underline-offset: 3px; }
+
 /* ── COLD CHAIN ─────────────────────────────────── */
 #logistics {
     background:var(--forest); padding:80px 5vw;

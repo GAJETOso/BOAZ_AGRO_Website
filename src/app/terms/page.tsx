@@ -12,7 +12,7 @@ export default function TermsPage() {
   return (
     <PolicyPage
       current="/terms"
-      effective="26 December 2026"
+      effective="2 January 2027"
       title={<>Terms of <em>Service</em></>}
       desc="The rules for using boazagro.com and BoazConnect, our farm-to-market platform. Please read them before you use either."
     >
@@ -51,6 +51,18 @@ export default function TermsPage() {
         <li><strong>Problems.</strong> Report a problem with an order before the money is released. We hold the payment while we look into it, and decide whether it is paid to the seller or refunded to the buyer. This does not limit your legal rights.</li>
         <li><strong>Anchor agreements and backing.</strong> An anchor agreement records what a buyer and a farmer have agreed; the buyer pays the farmer directly. Registering interest in backing a farmer is not an investment: no money is taken online and no return is promised.</li>
         <li>We may remove listings or offers that are inaccurate, unlawful or that break these terms.</li>
+      </ul>
+
+      <h3>Outgrower programmes</h3>
+      <p>In an outgrower programme, BOAZ AGRO or an approved buyer (the &ldquo;operator&rdquo;) gives a farmer inputs on credit and the farmer sells the harvest to the operator. Where BOAZ AGRO is the operator, it is the buyer. Otherwise the agreement is between the operator and the farmer, and BOAZ AGRO is not a party to it.</p>
+      <ul>
+        <li><strong>The offer.</strong> Each programme shows the produce, the price per unit, the inputs offered, the closing and harvest dates and any other terms. Read them before you ask to join. The price cannot be changed on BoazConnect once the programme is posted.</li>
+        <li><strong>Joining.</strong> By asking to join, a farmer agrees to sell the harvest to the operator at that price and to repay the cost of the inputs. The agreement begins when the operator accepts. Until then the farmer may withdraw.</li>
+        <li><strong>Inputs.</strong> The operator records each input and its value. Only inputs the farmer confirms receiving are counted as owed or taken from a payment. If a record is wrong, do not confirm it; say what is wrong.</li>
+        <li><strong>Payment.</strong> When the harvest is delivered, what the farmer owes for inputs is taken from its value and the operator pays the farmer the rest directly. BoazConnect does not hold or move this money. The farmer should confirm on the platform only money that has arrived.</li>
+        <li><strong>What is still owed.</strong> If the harvest does not cover the inputs, the balance stays owed to the operator. BoazConnect adds no interest or charge to it.</li>
+        <li><strong>Ending early.</strong> Either side may cancel a running agreement on the platform, giving a reason. Cancelling does not cancel what is already owed for inputs, and it does not limit any claim either side has under the law.</li>
+        <li><strong>The record.</strong> BoazConnect keeps what each side enters. It does not check the quantity or quality of inputs or harvests. A written agreement signed between the operator and the farmer takes priority over this part of these terms.</li>
       </ul>
 
       <h2>4. Market prices</h2>
